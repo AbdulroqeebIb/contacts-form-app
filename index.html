@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="stlye.css" />
+  </head>
+  <body>
+    <form>
+      <h3>Contact Us</h3>
+      <div class="form-first-last-name">
+        <div class="form-name">
+          <label for="firstName">First Name <span>*</span></label>
+          <input class="form-input" type="text" id="firstName" />
+        </div>
+
+        <div class="form-name">
+          <label for="lastName">Last Name <span>*</span></label>
+          <input type="text" id="lastName" />
+        </div>
+      </div>
+
+      <div class="form-name">
+        <label for="Email">Email Address <span>*</span></label>
+        <input type="email" id="email" />
+      </div>
+
+      <div class="form-query-name form-name">
+        <label>Query Type <span>*</span></label>
+        <div class="radio-group">
+          <div class="radio-box">
+            <input type="radio" name="query-type" id="query-type-1" />
+            <label for="query-type-1">General Enqiury</label>
+          </div>
+
+          <div class="radio-box">
+            <input type="radio" name="query-type" id="query-type-2" />
+            <label for="query-type-2">Support Request</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-name">
+        <label for="message">Message <span>*</span></label>
+        <textarea name="Message" id="message"></textarea>
+      </div>
+
+      <div class="accept-term">
+        <input type="checkbox" name="accept-term" id="accept-term" />
+        <label>I consent to being contacted by the team <span>*</span></label>
+      </div>
+
+      <button>Submit</button>
+    </form>
+    <script src="index.js">
+      // console.log("Hello world javascript");
+    </script>
+  </body>
+</html>
